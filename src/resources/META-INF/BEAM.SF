@@ -1,0 +1,38 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA-256-Digest-Manifest: 5tbgoiaV+oBK5lvI7Aqpm4LeyaYA84Uo6yxuPmJ//w0=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA-256-Digest: /rPK+hbDEMHMOqMJc4/NEG2gkcXM/kZbtXFMibSd76s=
+
+Name: assets/sniffer.js
+SHA-256-Digest: H9hKZEg9RTKHGKiQYH9nCduT2mhVoE8Les2XVcqFneI=
+
+Name: assets/ui.html
+SHA-256-Digest: ZJSQxttCz/ofwS/lH5GG6IHQDOF9cO2sraq5CisvBzE=
+
+Name: classes.dex
+SHA-256-Digest: IHLLrlchGyzHexcJg+tpDMEt2SnKCa2dadwcrAoeiZw=
+
+Name: res/mipmap-hdpi/ic_launcher.png
+SHA-256-Digest: ktI/iB2Gq4E787dbmMYYHUbsik0bC4rTAdWiJsiYdyg=
+
+Name: res/mipmap-mdpi/ic_launcher.png
+SHA-256-Digest: 0jvPIQ06jEgrhdEJe44c0lvG9/b7/vl0pbM0iGUDGH4=
+
+Name: res/mipmap-xhdpi/ic_launcher.png
+SHA-256-Digest: JF44UB2eAY1vY6B1UvUEQ/MCBpWvx7f5YwROEF1ngtU=
+
+Name: res/mipmap-xxhdpi/ic_launcher.png
+SHA-256-Digest: itvBlcUgrOpqVl75e9OP+0kg0iPJZO6vtgkicGF4/Fw=
+
+Name: res/mipmap-xxxhdpi/ic_launcher.png
+SHA-256-Digest: Co1eXOND13oyv7Iq6HpHVdYoHZvtJYC4H0Ak8LZFZ/Y=
+
+Name: res/raw/castclient_p12
+SHA-256-Digest: xhRF+S51EYoABoz7ckzSwOIHOIw61pw3b1oOiVSLbkA=
+
+Name: resources.arsc
+SHA-256-Digest: acRc/2B/VcGhcczOvnyjmM0ny0XWsyP0RLdXIJyYMvY=
+
